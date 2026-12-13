@@ -1,0 +1,12 @@
+@page "/student/{id:int}"
+
+<h1>Student Details</h1>
+
+<p><strong>Student ID:</strong> @Id</p>
+
+<a href="/students" class="btn btn-secondary">Back to Students</a>
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+}
